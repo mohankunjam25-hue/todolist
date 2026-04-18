@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: aqua;
+    gap: 5%;
+}
+
+#toDoListTitle {
+    color: black;
+    font-weight: bold;
+    font-size: 120%;
+    margin-top: 2%;
+    transition: all ease 1s;
+}
+
+#toDoListTitle:hover {
+    color: red;
+}
+
+.box {
+    align-items: center;
+    text-align: center;
+    width: 400px;
+    background-color: rgba(165, 42, 42, 0.384);
+    height: 50%;
+    border: 1px solid blue;
+    border-radius: 8px;
+    box-shadow: 70px 10px 40px 20px;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-2px);
+    box-shadow: 50px 1px 50px 10px rgba(132, 160, 124, 0.84);
+    background-color: rgba(199, 177, 177, 0.808);
+}
+
+.inputTaskmI {
+    padding: 15px;
+    border-radius: 40px;
+    margin-top: 10%;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    width: 200px;
+    text-align: center;
+}
+
+.inputTaskm {
+    padding: 8px;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+}
+
+.inputTaskmAdd {
+    padding: 15px;
+    margin-left: 2%;
+    width: 50px;
+    border-radius: 40px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: rgba(0, 0, 255, 0.537);
+    font-family: 'Courier New';
+    font-weight: 18px bold;
+    cursor: pointer;
+}
+
+.taskList {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    width: 400px;
+    background-color: rgba(165, 42, 42, 0.384);
+    height: 50%;
+    border: 1px solid blue;
+    border-radius: 8px;
+    box-shadow: 70px 10px 40px 20px;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
